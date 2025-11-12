@@ -1,0 +1,23 @@
+{
+  "name": "kostiyk-portfolio",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Portfolio website for Kostiyk Roman",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": ["portfolio", "express", "ejs"],
+  "author": "Kostiyk Roman",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9",
+    "body-parser": "^1.20.2",
+    "helmet": "^7.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
